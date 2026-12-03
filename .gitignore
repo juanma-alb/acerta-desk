@@ -1,0 +1,23 @@
+# Dependencias y builds
+node_modules/
+dist/
+build/
+.turbo/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Logs y reportes
+*.log
+coverage/
+playwright-report/
+test-results/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
